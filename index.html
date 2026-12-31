@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year Chaitanya🎉</title>
+<title>Happy New Year Chaitanya🎉</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;padding:24px 0;display:flex;justify-content:center;align-items:center;
+ font-family:Arial,sans-serif;text-align:center;color:white;overflow-x:hidden;
+ background:linear-gradient(135deg,#090979,#7209b7,#f72585);
+ background-size:300% 300%;animation:bg 8s ease infinite alternate
+}
+@keyframes bg{to{background-position:100% 50%}}
+.card{
+ position:relative;z-index:2;width:90%;max-width:430px;padding:26px 20px;
+ border-radius:25px;background:rgba(255,255,255,.14);
+ border:1px solid rgba(255,255,255,.4);box-shadow:0 0 30px #ff69b4
+}
+h1{color:#ffe0ff;text-shadow:0 0 20px #ff00ff}
+.year{font-size:clamp(54px,15vw,70px);font-weight:bold;color:gold;text-shadow:0 0 25px gold}
+.name{color:#ffb6e6;font-size:32px}
+p{font-size:17px;line-height:1.7}
+button{padding:13px 22px;margin:10px;border:0;border-radius:30px;
+ background:linear-gradient(45deg,#ff1493,#9400d3);color:white;font-size:16px}
+#surprise{display:none;margin-top:20px;color:#ffe0f5;line-height:1.8}
+.floating{position:fixed;bottom:-30px;z-index:1;animation:float 6s linear forwards;pointer-events:none}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="card">
+ <h1>🎆 HAPPY NEW YEAR 🎆</h1>
+ <div class="year">2027</div>
+ <h2> Oi <span class="name">Chaitanya</span> 💜</h2>
+ <p>
+ I took the first step with you in 2027! ✨<br><br>
+ May your days be filled with happiness, your dreams become reality,
+ and your smile never fade. 🦋<br><br>
+ Thank you for being such a wonderful kuchupuchu. ❤️
+ </p>
+ <button onclick="openSurprise()">🎁 Open Your Surprise</button>
+ <div id="surprise">
+  <h2>💌 A Message For You</h2>
+Oi Chaitanya, our friendship is one of the best gifts in my life, and , I wish our friendship becomes stronger, our memories become sweeter, and our bond never fades. ✨. ❤️
+May 2027 bring us more happiness, laughter, unforgettable memories and endless friendship.
+No matter how many ups and downs come, let's keep our bond strong forever. Happy New Year 2027! 🫂🎉❤️
+  Thank you for every laugh, every memory and every moment.<br><br>
+  Keep smiling and shining! 🌟
+  <h2>Forever Best Friends! 🫂</h2>
+  🎉 HAPPY NEW YEAR 2027 🎉
+ </div>
+</div>
+<script>
+function openSurprise(){
+ document.getElementById("surprise").style.display="block";
+}
+function createFloating(){
+ const items=["💜","🦋","💖","✨","🎆"];
+ const el=document.createElement("div");
+ el.className="floating";
+ el.textContent=items[Math.floor(Math.random()*items.length)];
+ el.style.left=Math.random()*100+"vw";
+ el.style.fontSize="25px";
+ document.body.appendChild(el);
+ setTimeout(()=>el.remove(),6000);
+}
+setInterval(createFloating,450);
+</script>
+</body>
+</html>
